@@ -9,15 +9,28 @@
   <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 	<link rel="icon" href="favicon.png" type="image/png">
-  <meta name="description" content="A political science and computer science student at George Washington University researches lawmaking, misinformation, and AI governance.">
+  <meta name="description" content="About Brendan Finnegan, a George Washington University student interested in technology policy, AI governance, and online misinformation.">
   <link rel="canonical" href="https://brendanfinnegan.me/about.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="About">
-  <meta property="og:description" content="A political science and computer science student at George Washington University researches lawmaking, misinformation, and AI governance.">
+  <meta property="og:description" content="About Brendan Finnegan, a George Washington University student interested in technology policy, AI governance, and online misinformation.">
   <meta property="og:url" content="https://brendanfinnegan.me/about.html">
   <meta property="og:image" content="https://brendanfinnegan.me/images/og-image-v2.png">
   <meta property="og:site_name" content="Brendan Finnegan">
   <meta name="twitter:card" content="summary_large_image">
+  <style>
+    .about-page > section { margin-top: var(--space-3); }
+    .about-page .experience-list h3 { margin-bottom: 0.25rem; }
+    .about-page .experience-list .post-meta { margin-bottom: 0.4rem; }
+    .resume-viewer {
+      display: block;
+      width: 100%;
+      height: 72vh;
+      min-height: 24rem;
+      margin-top: var(--space-1);
+      border: 1px solid var(--line);
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -27,81 +40,50 @@
         <ul class="nav">
           <li><a href="writing.html">Writing</a></li>
           <li><a href="research.html">Research</a></li>
-          <li><a href="about.html">About</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main class="container section">
-    <article class="prose">
+    <article class="prose about-page">
       <h1>About</h1>
-      <p>I'm studying Political Science and Computer Science at The George Washington University, with an expected graduation in May 2029. I'm interested in lawmaking, misinformation, and AI governance.</p>
-
-      <section aria-labelledby="education-heading">
-        <h2 id="education-heading">Education</h2>
-        <p><strong>The George Washington University</strong> | Washington, DC<br>
-          Bachelor of Arts in Political Science &amp; Computer Science<br>
-          Expected graduation: May 2029<br>
-          Cumulative GPA: 3.97/4.00</p>
-        <ul>
-          <li>Presidential Scholar</li>
-          <li>Columbian College of Arts and Sciences Dean's List</li>
-        </ul>
-        <p><strong>Relevant coursework:</strong> Legislative Politics, Public Opinion, Media &amp; Politics, Interest Groups and Lobbying.</p>
-        <p><strong>Research:</strong> I used R and multiple regression analysis to examine relationships between state-level political and demographic characteristics and ICE arrest rates.</p>
-      </section>
+      <p>I study political science and computer science at George Washington University. I’m interested in how Congress approaches AI, privacy, and online misinformation.</p>
 
       <section aria-labelledby="experience-heading">
-        <h2 id="experience-heading">Experience</h2>
+        <h2 id="experience-heading">Selected experience</h2>
         <ul class="experience-list">
           <li>
+            <h3>Office of Rep. Kelly Morrison (MN-03)</h3>
+            <p class="post-meta">Incoming Congressional Intern · January–May 2027 · Washington, DC</p>
+          </li>
+          <li>
             <h3>Minnesota DFL</h3>
-            <p><strong>Volunteer Phone Banker</strong> | Remote | September 2026 - October 2026</p>
-            <ul class="experience-tasks">
-              <li>Conducted weekly phone-banking outreach to Minnesota voters as part of DFL campaign efforts, communicating with voters and recording responses in campaign databases.</li>
-            </ul>
-          </li>
-          <li>
-            <h3>Mini-Hops Gymnastics</h3>
-            <p><strong>Coach</strong> | Plymouth, MN | June 2022 - Present</p>
-            <ul class="experience-tasks">
-              <li>Supervised groups of 40+ children in a structured summer camp.</li>
-              <li>As lead camp coach, led teams of 4-8 coaches and assistants, delegating responsibilities and coordinating daily operations.</li>
-              <li>Represented the organization professionally while communicating with families.</li>
-            </ul>
-          </li>
-          <li>
-            <h3>GW Parliamentary Debate Society</h3>
-            <p><strong>Communications Chair</strong> | Washington, DC | August 2026 - Present</p>
-            <ul class="experience-tasks">
-              <li>Managed external communications through Instagram and campus recruitment, creating promotional content for events, achievements, and membership outreach.</li>
-              <li>Brought in 100+ students to Interest Meetings through recruitment.</li>
-              <li>Handled internal communications through team newsletters and email updates.</li>
-            </ul>
+            <p class="post-meta">Volunteer Phone Banker · September–October 2026</p>
+            <p>I called Minnesota voters each week during the 2026 campaign and recorded their responses.</p>
           </li>
           <li>
             <h3>Isegora Briefs</h3>
-            <p><strong>Founder &amp; Director</strong> | Online | June 2024 - June 2026</p>
-            <ul class="experience-tasks">
-              <li>Mobilized and led a 30+ member volunteer team to produce 1,000+ pages of debate research for 2,500+ students nationwide, coordinating assignments and deadlines.</li>
-              <li>Created and maintained a website using Wix and used multiple social media platforms to reach audiences.</li>
-              <li>Researched, wrote, edited, and organized debate materials for a national audience.</li>
-            </ul>
+            <p class="post-meta">Founder and Director, 2024–2026</p>
+            <p>I coordinated volunteer writers and edited free research briefs for high school debaters.</p>
           </li>
         </ul>
       </section>
 
       <section aria-labelledby="resume-heading">
-        <h2 id="resume-heading">Resume</h2>
-        <p><a href="files/resume.pdf" download>Download my resume (PDF)</a></p>
+        <h2 id="resume-heading">Résumé</h2>
+        <object class="resume-viewer" data="files/resume.pdf" type="application/pdf"
+          aria-label="Brendan Finnegan’s résumé">
+          <p>Your browser can’t display the PDF inline. <a href="files/resume.pdf">Open the résumé PDF</a>.</p>
+        </object>
       </section>
 
       <section aria-labelledby="contact-heading">
         <h2 id="contact-heading">Contact</h2>
         <ul>
-		  <li>Email: <a id="email-link" href="#">available with JavaScript on</a></li> 
-	      <li>LinkedIn: <a href="https://www.linkedin.com/in/brendan-e-finnegan/">LinkedIn profile</a></li>
+          <li>Email: <a id="email-link" href="#">available with JavaScript on</a></li>
+          <li>LinkedIn: <a href="https://www.linkedin.com/in/brendan-e-finnegan/">LinkedIn profile</a></li>
         </ul>
       </section>
     </article>
